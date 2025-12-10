@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>קוד אתי – צמפיון מוטוס</title>
+
+  <!-- Bootstrap RTL  -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.rtl.min.css"
+    integrity="sha384-DOXMLfHhQkvFFp+rWTZwVlPVqdIhpDVYT9csOnHSgWQWPX0v5MCGtjCJbY6ERspU" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Skip to main content for keyboard/screen-reader users -->
+  <a class="skip-link" href="#main-content">דלגי לתוכן המרכזי</a>
+
+  <!-- Header / Masthead -->
+  <header class="sticky-top bg-brand py-4 border-bottom border-2 shadow-sm">
+    <div class="container">
+     <!-- Hamburger button (mobile only) - positioned absolutely -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navMenu" aria-controls="navMenu" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+   <div >
+        <!-- Right side: Title -->
+        <div>
+          <h1 class="h2 mb-0 text-on-brand">קוד אתי – צמפיון מוטוס</h1>
+      
+        </div>
+
+        <!-- Right side: Desktop nav only -->
+        <nav class="navbar-nav-desktop" aria-label="ניווט ראשי">
+          <ul class="nav nav-pills gap-2">
+            <li class="nav-item"><a class="nav-link text-on-brand" href="#intro">מבוא</a></li>
+            <li class="nav-item"><a class="nav-link text-on-brand" href="#units">יחידות</a></li>
+            <li class="nav-item"><a class="nav-link text-on-brand" href="#form">טופס</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Offcanvas navigation menu (mobile only) -->
+      <nav class="offcanvas offcanvas-end" tabindex="-1" id="navMenu" aria-labelledby="navMenuLabel">
+        <div class="offcanvas-header bg-brand">
+          <h5 class="offcanvas-title text-on-brand" id="navMenuLabel">ניווט</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body bg-brand">
+          <ul class="nav flex-column gap-2">
+            <li class="nav-item"><a class="nav-link text-on-brand" href="#intro" data-bs-dismiss="offcanvas">מבוא</a></li>
+            <li class="nav-item"><a class="nav-link text-on-brand" href="#units" data-bs-dismiss="offcanvas">יחידות</a></li>
+            <li class="nav-item"><a class="nav-link text-on-brand" href="#form" data-bs-dismiss="offcanvas">טופס</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main-content">
+    <!-- Intro Section -->
+    <section id="intro" class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <!-- Text column -->
+          <div class="col-12 col-lg-6">
+            <header class="mb-3">
+              <h2 class="h3 mb-1">שלום <span id="learner-name"><strong>שם הלומדת/הלומד</strong></span>!</h2>
+              <p class="lead mb-0">
+                קוד אתי הוא סט של כללים וערכים המנחים את התנהגותנו בארגון.
+              </p>
+            </header>
+
+            <p class="mb-0">
+              בודאי ידעת שהקוד האתי הוא חלק חשוב מתרבות כל ארגון מקצועי. בפרט בחברה שלנו, אנחנו מאמינים שאתיקה עסקית וערכים חזקים הם הבסיס לשיתוף פעולה בר השקעה ובעלי משמעות. יחידת הלמידה הזו תעזור לך להבין את הכללים החשובים ביותר של קוד האתי שלנו.
+            </p>
+          </div>
+
+          
+          <!-- Image column -->
+<div class="col-12 col-lg-6">
+  <figure class="m-0">
+   
+    <figcaption class="visually-hidden">תמונת אווירה – המחשה לנושא הקוד האתי</figcaption>
+  </figure>
+</div>
+        </div>
+
+        <div class="mt-4">
+          <a class="btn btn-brand btn-lg" href="#units" aria-label="התחלת למידה: מעבר ליחידות הלמידה">
+            התחלת למידה
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Units Section -->
+    <section id="units" class="py-5">
+      <div class="container">
+        <header class="mb-4">
+          <h2 class="h3 mb-3">7 עקרונות של קוד אתי</h2>
+          
+          <!-- Search Box -->
+          <div class="row mb-4">
+            <div class="col-12 col-md-8 offset-md-2">
+              <div class="input-group">
+                <input type="text" id="searchInput" class="form-control" placeholder="חפשי עקרון..." aria-label="חיפוש עקרונות">
+                <button class="btn btn-brand" id="searchBtn" type="button">חפש</button>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Units Grid -->
+        <div class="row g-4" id="unitsContainer">
+          
+          <!-- Unit 1 -->
+          <div class="col-12 col-md-6 col-lg-4 unit-card" data-unit-name="שמירה על סודיות ופרטיות">
+            <article class="card h-100 border-2 shadow-sm">
+              <img src="assets/1.jpg" class="card-img-top" alt="שמירה על סודיות ופרטיות">
+              <div class="card-body">
+                <h3 class="card-title h5">שמירה על סודיות ופרטיות</h3>
+                <p class="card-text small">הגנה על מידע אישי ורגיש של עובדים, לקוחות וגורמים חיצוניים. כלל זה אוסר שיתוף מידע ללא הרשאה ומדגיש את חשיבות השימוש המאובטח במערכות ארגוניות.</p>
+              </div>
+              <div class="card-footer bg-transparent">
+                <button class="btn btn-brand btn-sm w-100">קרא עוד</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Unit 2 -->
+          <div class="col-12 col-md-6 col-lg-4 unit-card" data-unit-name="התנהגות מקצועית ומכבדת">
+            <article class="card h-100 border-2 shadow-sm">
+              <img src="assets/2.jpg" class="card-img-top" alt="התנהגות מקצועית ומכבדת">
+              <div class="card-body">
+                <h3 class="card-title h5">התנהגות מקצועית ומכבדת</h3>
+                <p class="card-text small">ציפייה מכל עובד לנהוג בכבוד, בנימוס וביחס שוויוני כלפי עמיתים ומנהלים. כולל איסור על אפליה, הטרדה או שימוש בשפה פוגענית.</p>
+              </div>
+              <div class="card-footer bg-transparent">
+                <button class="btn btn-brand btn-sm w-100">קרא עוד</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Unit 3 -->
+          <div class="col-12 col-md-6 col-lg-4 unit-card" data-unit-name="שקיפות ואמינות">
+            <article class="card h-100 border-2 shadow-sm">
+              <img src="assets/3.jpg" class="card-img-top" alt="שקיפות ואמינות">
+              <div class="card-body">
+                <h3 class="card-title h5">שקיפות ואמינות</h3>
+                <p class="card-text small">הצגת מידע נכון ומדויק, דיווח על טעויות בזמן, הימנעות מהסתרת מידע או יצירת מצגי שווא. עיקרון זה מהווה בסיס לאמון בתוך הארגון ומחוצה לו.</p>
+              </div>
+              <div class="card-footer bg-transparent">
+                <button class="btn btn-brand btn-sm w-100">קרא עוד</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Unit 4 -->
+          <div class="col-12 col-md-6 col-lg-4 unit-card" data-unit-name="שמירה על כללי בטיחות">
+            <article class="card h-100 border-2 shadow-sm">
+              <img src="assets/4.jpg" class="card-img-top" alt="שמירה על כללי בטיחות">
+              <div class="card-body">
+                <h3 class="card-title h5">שמירה על כללי בטיחות</h3>
+                <p class="card-text small">עמידה בהנחיות הבטיחות, שימוש נכון בציוד והקפדה על דיווח מיידי על מפגעים. הכלל נועד לשמור על שלומם של כל העובדים.</p>
+              </div>
+              <div class="card-footer bg-transparent">
+                <button class="btn btn-brand btn-sm w-100">קרא עוד</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Unit 5 -->
+          <div class="col-12 col-md-6 col-lg-4 unit-card" data-unit-name="אחריות מקצועית">
+            <article class="card h-100 border-2 shadow-sm">
+              <img src="assets/5.jpg" class="card-img-top" alt="אחריות מקצועית">
+              <div class="card-body">
+                <h3 class="card-title h5">אחריות מקצועית</h3>
+                <p class="card-text small">לקיחת אחריות על ביצוע המשימות, עמידה בלוחות זמנים ובסטנדרטים, ופנייה לעזרה בעת הצורך. ציפייה לעבודה מדויקת ושקולה.</p>
+              </div>
+              <div class="card-footer bg-transparent">
+                <button class="btn btn-brand btn-sm w-100">קרא עוד</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Unit 6 -->
+          <div class="col-12 col-md-6 col-lg-4 unit-card" data-unit-name="שימוש ראוי במשאבי הארגון">
+            <article class="card h-100 border-2 shadow-sm">
+              <img src="assets/6.jpg" class="card-img-top" alt="שימוש ראוי במשאבי הארגון">
+              <div class="card-body">
+                <h3 class="card-title h5">שימוש ראוי במשאבי הארגון</h3>
+                <p class="card-text small">משאבים כגון מחשבים, ציוד ומערכות מיועדים לעבודה בלבד. הכלל אוסר שימוש פרטי מופרז או פעילות המעמידה את הארגון בסיכון.</p>
+              </div>
+              <div class="card-footer bg-transparent">
+                <button class="btn btn-brand btn-sm w-100">קרא עוד</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Unit 7 -->
+          <div class="col-12 col-md-6 col-lg-4 unit-card" data-unit-name="מניעת ניגוד עניינים">
+            <article class="card h-100 border-2 shadow-sm">
+              <img src="assets/7.jpg" class="card-img-top" alt="מניעת ניגוד עניינים">
+              <div class="card-body">
+                <h3 class="card-title h5">מניעת ניגוד עניינים</h3>
+                <p class="card-text small">הימנעות ממצבים שבהם האינטרסים האישיים של העובד עלולים להתנגש עם האינטרסים של הארגון. כולל חובת דיווח על קשרים אישיים או עסקיים רלוונטיים.</p>
+              </div>
+              <div class="card-footer bg-transparent">
+                <button class="btn btn-brand btn-sm w-100">קרא עוד</button>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Section -->
+    <section id="form" class="py-5 bg-light">
+      <div class="container">
+        <header class="mb-4">
+          <h2 class="h3">אישור הבנת קוד אתי</h2>
+          <p class="text-muted">אנא מלא/י את הטופס הבא כדי להשלים את יחידת הלמידה</p>
+        </header>
+
+        <div class="row">
+          <div class="col-12 col-lg-8 offset-lg-2">
+            <form id="quiz-form">
+              
+              
+           <article class="p-3 border rounded-3 bg-white mb-3">
+  <h3 class="h5" id="q1-title">1) הסבר/י במילים שלך מהו הקוד האתי?</h3>
+  <label class="form-label" for="q1input">
+    כתוב/י הסבר קצר (לפחות 50 תווים):
+    <span class="text-danger" aria-hidden="true">*</span>
+    <span class="visually-hidden">שדה חובה</span>
+  </label>
+  <textarea id="q1input" name="q1" class="form-control" placeholder="הסביר/י במילים שלך מהו הקוד האתי..." minlength="50" maxlength="1000" required aria-required="true" style="direction: rtl;" rows="5"></textarea>
+  <div id="q1-hint" class="form-text">
+    יש להזין לפחות 50 תווים ולא יותר מ-1000 תווים.
+  </div>
+</article>
+
+             
+              <article class="p-3 border rounded-3 bg-white mb-3">
+                <h3 class="h5" id="q2-title">2) דוא"ל</h3>
+                <label class="form-label" for="q2input">
+                  הכנס/י את כתובת הדוא"ל שלך:
+                  <span class="text-danger" aria-hidden="true">*</span>
+                  <span class="visually-hidden">שדה חובה</span>
+                </label>
+                <input type="email" id="q2input" name="q2" class="form-control" placeholder="example@champmon.com" required aria-required="true" style="direction: rtl;">
+              </article>
+
+             
+              <article class="p-3 border rounded-3 bg-white mb-3">
+                <h3 class="h5" id="q3-title">3) איזה עקרון נראה לך הכי חשוב?</h3>
+                <p class="mb-3">בחר/י עקרון אחד:
+                  <span class="text-danger" aria-hidden="true">*</span><span class="visually-hidden">שדה חובה</span>
+                </p>
+                <fieldset aria-labelledby="q3-title">
+                  <legend class="visually-hidden">בחירת עקרון</legend>
+                  <div class="row gy-2">
+                    <div class="col-12 col-md-6">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" id="q3a" value="שמירה על סודיות" required>
+                        <label class="form-check-label" for="q3a">שמירה על סודיות ופרטיות</label>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" id="q3b" value="התנהגות מקצועית">
+                        <label class="form-check-label" for="q3b">התנהגות מקצועית ומכבדת</label>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" id="q3c" value="שקיפות">
+                        <label class="form-check-label" for="q3c">שקיפות ואמינות</label>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" id="q3d" value="בטיחות">
+                        <label class="form-check-label" for="q3d">שמירה על כללי בטיחות</label>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" id="q3e" value="אחריות">
+                        <label class="form-check-label" for="q3e">אחריות מקצועית</label>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" id="q3f" value="משאבים">
+                        <label class="form-check-label" for="q3f">שימוש ראוי במשאבי הארגון</label>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" id="q3g" value="ניגוד עניינים">
+                        <label class="form-check-label" for="q3g">מניעת ניגוד עניינים</label>
+                      </div>
+                    </div>
+                  </div>
+                </fieldset>
+              </article>
+
+              <!-- Form actions -->
+              <div class="d-flex flex-wrap gap-2">
+               
+                <button type="reset" class="btn btn-outline-brand">ניקוי טופס</button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Completion Section -->
+    <section id="completion" class="py-5 bg-light border-top">
+      <div class="container">
+        <header class="mb-4">
+          <h2 class="h4 fw-bold text-brand">סיכום</h2>
+        </header>
+
+        <p class="">
+          כל הכבוד! הגעת לסוף יחידת הלמידה בנושא <strong>קוד אתי צמפיון מוטוס</strong>.
+          במהלך היחידה נחשפת לשבעה עקרונות מרכזיים של קוד אתי —
+          מ<strong>שמירה על סודיות</strong> דרך <strong>התנהגות מקצועית</strong>, ועד ל<strong>מניעת ניגוד עניינים</strong>.
+        </p>
+
+        <p class="mb-4">
+          הידע שרכשת יוכל לסייע לך ליישם את הערכים של הארגון בכל מקום עבודה, ולתרום לסביבת עבודה בטוחה, שקופה ומכבדת לכולנו.
+        </p>
+
+        <div class="d-flex flex-column gap-3 align-items-center">
+          <button id="btn-finalize" class="btn btn-brand btn-lg px-5">
+            הגשת היחידה לסיום
+          </button>
+          <p class="small mb-0">
+            ניתן להגיש את היחידה רק לאחר מענה על כלל השאלות בטופס. לחיצה על הכפתור תסמן את השלמת הלמידה ותשמור את ההתקדמות שלך במערכת.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 border-top">
+    <div class="container">
+      <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-2">
+        <p class="mb-0">יחידת למידה בנושא קוד אתי לחברה צמפיון מוטוס</p>
+        <nav aria-label="ניווט תחתון">
+          <ul class="nav">
+            <li class="nav-item"><a class="nav-link px-2" href="#intro">לראש העמוד</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+    crossorigin="anonymous"></script>
+
+  <!-- SCORM wrapper -->
+  <script src="SCORM_API_wrapper.js"></script>
+
+  <!-- main JS -->
+  <script src="main.js"></script>
+
+  <!-- Submit Modal (single modal, two states: loading / success) -->
+  <div class="modal fade" id="modal-submit" tabindex="-1" aria-labelledby="modalSubmitLabel" aria-hidden="true"
+    data-bs-backdrop="static" data-bs-keyboard="false">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center">
+
+        <!-- State: Loading -->
+        <div id="state-loading" class="p-5">
+          <div class="spinner-border mb-3" role="status" aria-hidden="true"></div>
+          <p id="modalSubmitLabel" class="mb-0">שולחים נתונים ל־LMS…</p>
+        </div>
+
+        <!-- State: Success (hidden initially) -->
+        <div id="state-success" class="d-none">
+          <div class="modal-header">
+            <h5 class="modal-title">ההגשה נקלטה</h5>
+            <button type="button" class="btn-close ms-0" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            הנתונים נשלחו בהצלחה. ניתן לסגור את החלון ולחזור לאתר הקורס.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-brand" data-bs-dismiss="modal">סגירה</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,396 @@
+:root {
+  --clr-main: #FFC000;
+  --clr-main-hover: #FFD633;
+  --clr-correct: #94d5a0;
+  --clr-correct-hover: #b7e3bf;
+  --clr-incorrect: #f9bbb9;
+  --clr-incorrect-hover: #f39895;
+  --clr-disabled: #d8d7d7;
+  --clr-text: #000000;
+  --clr-bg-1: #f8f8f8;
+  --clr-bg-2: #f0f0f0;
+  --clr-white: #ffffff;
+  --clr-header-bg: #1a1a1a;
+  --clr-header-text: #ffffff;
+
+
+  --font-family-base: "Rubik", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-black: 900;
+}
+
+/* =========================================
+   General
+   ========================================= */
+
+body {
+  color: var(--clr-text);
+  background: var(--clr-bg-1);
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-regular);
+  font-optical-sizing: auto;
+  font-style: normal
+}
+
+/* Headings */
+h1,
+.h1 {
+  font-weight: var(--font-weight-black);
+}
+
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4 {
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Alternate section backgrounds to improve visual rhythm */
+section:nth-of-type(even) {
+  background: var(--clr-bg-2);
+}
+
+/* Primary brand utilities mapped onto Bootstrap semantics */
+.bg-brand {
+  background-color: var(--clr-header-bg) !important;
+  color: var(--clr-header-text) !important;
+}
+
+.text-on-brand {
+  color: var(--clr-header-text) !important;
+}
+
+/* Links and focus states with accessible outlines */
+a {
+  color: var(--clr-main);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover,
+a:focus {
+  color: var(--clr-text);
+  background: var(--clr-main-hover);
+  outline: 2px solid var(--clr-main);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+
+/* Button theming (keep Bootstrap structure; adjust minimal tokens) */
+.btn-brand {
+  background-color: var(--clr-main);
+  color: var(--clr-text);
+  border: 1px solid var(--clr-main);
+  font-weight: var(--font-weight-semibold);
+}
+
+.btn-brand:hover,
+.btn-brand:focus-visible {
+  background-color: var(--clr-main-hover);
+  color: var(--clr-text);
+  border-color: var(--clr-main);
+}
+
+.btn-outline-brand {
+  background-color: transparent;
+  color: var(--clr-main);
+  border: 1px solid var(--clr-main);
+}
+
+.btn-outline-brand:hover,
+.btn-outline-brand:focus-visible {
+  background-color: var(--clr-main-hover);
+  color: var(--clr-text);
+  border-color: var(--clr-main);
+}
+
+.btn-disabled {
+  background-color: var(--clr-disabled) !important;
+  border-color: var(--clr-disabled) !important;
+  color: var(--clr-text) !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+  /* keep contrast */
+}
+
+/* Status badges (static, no JS logic) */
+.badge-correct {
+  background-color: var(--clr-correct);
+  color: var(--clr-text);
+}
+
+.badge-incorrect {
+  background-color: var(--clr-incorrect);
+  color: var(--clr-text);
+}
+
+.badge-neutral {
+  background-color: var(--clr-disabled);
+  color: var(--clr-text);
+}
+
+/* =========================================
+   Card styling for units
+   ========================================= */
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-color: #ddd;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  color: var(--clr-header-bg);
+  font-weight: var(--font-weight-semibold);
+}
+
+.card-footer .btn-brand {
+  font-size: 0.9rem;
+}
+
+/* =========================================
+   Search Box
+   ========================================= */
+
+.input-group {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.input-group .form-control {
+  border: none;
+  padding: 0.75rem 1rem;
+}
+
+.input-group .btn-brand {
+  border: none;
+  padding: 0.75rem 1.5rem;
+}
+
+/* =========================================
+   Form styling
+   ========================================= */
+
+.form-control,
+.form-select {
+  border-color: #ddd;
+  border-radius: 0.5rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--clr-main);
+  box-shadow: 0 0 0 0.2rem rgba(255, 192, 0, 0.25);
+}
+
+.form-label {
+  font-weight: var(--font-weight-semibold);
+  color: var(--clr-text);
+}
+
+.form-check-input:checked {
+  background-color: var(--clr-main);
+  border-color: var(--clr-main);
+}
+
+/* =========================================
+   Quiz validation & feedback visuals
+   ========================================= */
+
+#quiz article.is-correct { 
+  border-color: var(--clr-correct) !important; 
+}
+
+#quiz article.is-incorrect { 
+  border-color: var(--clr-incorrect) !important; 
+}
+
+#quiz .q-feedback { 
+  margin-top: .75rem; 
+}
+
+#quiz .q-feedback .alert { 
+  border-right: 4px solid rgba(0,0,0,.08); 
+}
+
+/* =========================================
+   Anchor scroll offset for sticky header
+   ========================================= */
+
+section {
+  scroll-margin-top: 6rem; 
+}
+
+@media (max-width: 767.98px) {
+  section {
+    scroll-margin-top: 5rem;
+  }
+}
+
+/* =========================================
+   Accessibility
+   ========================================= */
+
+/* Skip-link accessibility */
+.skip-link {
+  position: absolute;
+  top: -1000px;
+  right: 1rem;
+  z-index: 1000;
+  background: var(--clr-main);
+  color: var(--clr-text);
+  padding: .5rem 1rem;
+  border-radius: .25rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+  outline: 3px solid var(--clr-main-hover);
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: no-preference) {
+  .nav-link {
+    transition: background-color .2s ease, color .2s ease;
+  }
+}
+
+/* =========================================
+   Responsive adjustments
+   ========================================= */
+
+@media (max-width: 767.98px) {
+  .card {
+    margin-bottom: 1rem;
+  }
+
+  .card-img-top {
+    height: 150px;
+  }
+}
+
+/* =========================================
+   Intro Section with Background Image
+   ========================================= */
+
+#intro {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/HEADER.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #ffffff;
+  padding: 120px 0;
+  position: relative;
+}
+
+#intro h2,
+#intro p,
+#intro .lead {
+  color: #ffffff;
+}
+
+#intro .btn-brand {
+  background-color: #FFC000;
+  color: #000000;
+  border-color: #FFC000;
+}
+
+#intro .btn-brand:hover {
+  background-color: #FFD633;
+}
+
+/* =========================================
+   Mobile Navigation (Hamburger)
+   ========================================= */
+
+/* Header positioning context */
+header.sticky-top {
+  position: relative;
+}
+
+/* Show nav on desktop, hide on mobile */
+@media (max-width: 991.98px) {
+  .navbar-nav-desktop {
+    display: none;
+  }
+}
+
+/* Hide hamburger button on desktop, show on mobile */
+@media (min-width: 992px) {
+  .navbar-toggler {
+    display: none;
+  }
+}
+
+/* Style the hamburger button - positioned absolutely at top left */
+.navbar-toggler {
+  border: 1px solid var(--clr-main);
+  padding: 0.2rem 0.4rem;
+  background-color: transparent;
+  min-width: auto;
+  width: auto;
+  height: auto;
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23FFC000' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  width: 1.25rem;
+  height: 1.25rem;
+  display: inline-block;
+}
+
+.navbar-toggler:focus {
+  border-color: var(--clr-main-hover);
+  outline: none;
+  box-shadow: none;
+}
+
+/* Style the offcanvas menu (mobile) */
+.offcanvas {
+  width: 280px;
+}
+
+.offcanvas-header {
+  background-color: var(--clr-header-bg);
+  border-bottom: 2px solid var(--clr-main);
+  padding: 1rem;
+}
+
+.offcanvas-title {
+  color: var(--clr-header-text);
+  font-weight: var(--font-weight-semibold);
+}
+
+.offcanvas-body {
+  background-color: var(--clr-header-bg);
+  padding: 1rem;
+}
+
+.offcanvas .nav-link {
+  color: var(--clr-header-text) !important;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease;
+  font-weight: var(--font-weight-regular);
+}
+
+.offcanvas .nav-link:hover {
+  background-color: var(--clr-main);
+  color: var(--clr-text) !important;
+}
